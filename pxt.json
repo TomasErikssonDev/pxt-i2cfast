@@ -4,15 +4,12 @@
     "dependencies": {
         "core": "*",
         "radio": "*",
-        "microphone": "*",
-        "OLED12864_I2C": "github:makecode-extensions/oled12864_i2c_v2#v1.0.0",
-        "oled": "github:Pythom1234/pxt-oled#v2.3.6"
+        "microphone": "*"
     },
     "files": [
         "main.blocks",
         "main.ts",
         "README.md",
-        "OLED.ts",
         "main.py",
         "i2cfast.cpp"
     ],
