@@ -1,5 +1,6 @@
 {
     "name": "pxt-i2cfast",
+    "version": "0.0.2",
     "description": "",
     "dependencies": {
         "core": "*",
