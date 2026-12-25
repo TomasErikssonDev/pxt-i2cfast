@@ -1,22 +1,14 @@
 {
-    "name": "pxt-i2cfast",
-    "version": "0.0.2",
-    "description": "",
+    "name": "i2c-fast",
+    "version": "0.0.1",
+    "description": "Set I2C frequency on micro:bit V2",
     "dependencies": {
         "core": "*",
-        "radio": "*",
         "microphone": "*"
     },
     "files": [
-        "main.blocks",
-        "README.md",
-        "main.py",
-        "i2cfast.cpp",
-        "shims.d.ts",
-        "main.ts"
-    ],
-    "testFiles": [
-        "test.ts"
+        "main.ts",
+        "i2cfast.cpp"
     ],
     "targetVersions": {
         "target": "9.0.13",
@@ -25,5 +17,5 @@
     "supportedTargets": [
         "microbit"
     ],
-    "preferredEditor": "blocksprj"
+    "preferredEditor": "tsprj"
 }
